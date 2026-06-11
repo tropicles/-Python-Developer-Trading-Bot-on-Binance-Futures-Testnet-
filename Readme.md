@@ -4,6 +4,7 @@
     .env must contain these variables , replace with api keys
 
     BINANCE_API_KEY=
+    
     BINANCE_API_SECRET=
 
 3) Create a virtual environment (.venv) - (All of this terminal task shall run in main directory 

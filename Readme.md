@@ -4,7 +4,7 @@
     .env must contain these variables , replace with api keys
 
     BINANCE_API_KEY=
-    
+
     BINANCE_API_SECRET=
 
 3) Create a virtual environment (.venv) - (All of this terminal task shall run in main directory 
@@ -30,7 +30,8 @@
    It has arguements along with it
 
    
-   Eg.  python cli.py --symbol BTCUSDT --side SELL --type LIMIT --quantity 0.05 --price 95000.50  for Selling
-        python cli.py --symbol BTCUSDT --side BUY --type MARKET --quantity 0.05    for buying
+   Eg.  python cli.py --symbol BTCUSDT --side SELL --type LIMIT --quantity 0.05 --price 95000.50  (for Selling)
+        
+        python cli.py --symbol BTCUSDT --side BUY --type MARKET --quantity 0.05    (for buying)
 
     

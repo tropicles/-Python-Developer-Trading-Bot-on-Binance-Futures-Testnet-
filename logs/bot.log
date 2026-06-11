@@ -1,0 +1,18 @@
+2026-06-11 19:57:59,030 [ERROR] Missing credentials. Please set BINANCE_API_KEY and BINANCE_API_SECRET environment variables.
+2026-06-11 19:59:41,332 [ERROR] Missing credentials. Please set BINANCE_API_KEY and BINANCE_API_SECRET environment variables.
+2026-06-11 20:00:52,985 [ERROR] Missing credentials. Please set BINANCE_API_KEY and BINANCE_API_SECRET environment variables.
+2026-06-11 20:03:49,340 [INFO] Successfully initialized Binance Futures Testnet Client
+2026-06-11 20:03:49,340 [INFO] Sending order request API call: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.05}
+2026-06-11 20:03:49,779 [INFO] API Success - Order ID: 14794736529, Status: NEW
+2026-06-11 22:39:10,075 [INFO] Successfully initialized Binance Futures Testnet Client
+2026-06-11 22:39:10,075 [INFO] Sending order request API call: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.05, 'price': 95000.5, 'timeInForce': 'GTC'}
+2026-06-11 22:39:10,547 [INFO] API Success - Order ID: 14836906886, Status: NEW
+2026-06-11 22:42:45,788 [INFO] Successfully initialized Binance Futures Testnet Client
+2026-06-11 22:42:45,788 [INFO] Sending order request API call: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.05, 'price': 1.0, 'timeInForce': 'GTC'}
+2026-06-11 22:42:46,300 [ERROR] Binance API Error: 400 - Price less than min price.
+2026-06-11 22:43:19,073 [INFO] Successfully initialized Binance Futures Testnet Client
+2026-06-11 22:43:19,073 [INFO] Sending order request API call: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.05}
+2026-06-11 22:43:19,583 [INFO] API Success - Order ID: 14838023809, Status: NEW
+2026-06-11 22:46:00,585 [INFO] Successfully initialized Binance Futures Testnet Client
+2026-06-11 22:46:00,588 [INFO] Sending order request API call: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.05, 'price': 95000.5, 'timeInForce': 'GTC'}
+2026-06-11 22:46:00,999 [INFO] API Success - Order ID: 14838765247, Status: NEW
